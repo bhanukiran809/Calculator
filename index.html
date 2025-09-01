@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"/> -->
+  <title>Calculator-JBK</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="calculator">
+    <div class="display" id="display" aria-live="polite">0</div>
+    <div class="keys" id="keys">
+      <button data-action="clear" class="key key-func">AC</button>
+      <button data-action="delete" class="key key-func">DEL</button>
+      <button data-action="percent" class="key key-op">%</button>
+      <button data-action="divide" class="key key-op">÷</button>
+
+      <button class="key">7</button>
+      <button class="key">8</button>
+      <button class="key">9</button>
+      <button data-action="multiply" class="key key-op">×</button>
+
+      <button type="button" class="key">4</button>
+      <button class="key">5</button>
+      <button class="key">6</button>
+      <button data-action="subtract" class="key key-op">−</button>
+
+      <button class="key">1</button>
+      <button class="key">2</button>
+      <button class="key">3</button>
+      <button data-action="add" class="key key-op">+</button>
+
+      <button class="key key-zero">0</button>
+      <button class="key">.</button>
+      <button data-action="equals" class="key key-equals">=</button>
+    </div>
+  </main>;
+
+  <script src="script.js" defer></script>
+</body>
+</html>

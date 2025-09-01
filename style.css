@@ -1,0 +1,101 @@
+:root {
+  --bg: #121212;
+  --panel: #1e1e1e;
+  --text: #f5f5f5;
+  --muted: #bdbdbd;
+  --op: #3a86ff;
+  --eq: #cf1d8b;
+  --danger: #ff5252;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(1000px 600px at 50% -200px, #222 0%, #111 60%, #0a0a0a 100%), var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background-color: #3e3cc4;
+}
+
+.calculator {
+  width: min(380px, 92vw);
+  background: var(--panel);
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.45);
+  overflow: hidden;
+}
+
+.display {
+  padding: 24px 16px;
+  font-size: clamp(1.75rem, 6vw, 2.5rem);
+  text-align: right;
+  letter-spacing: 0.5px;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  background: linear-gradient(180deg, #222 0%, #1a1a1a 100%);
+  border-bottom: 1px solid #2b2b2b;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 16px;
+  background: #161616;
+}
+
+.key {
+  appearance: none;
+  border: 1px solid #2a2a2a;
+  background: #222;
+  color: var(--text);
+  font-size: 1.1rem;
+  padding: 18px 0;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.06s ease, background 0.2s ease, border-color 0.2s ease;
+  user-select: none;
+}
+
+.key:hover { background: #272727; }
+
+.key:active { transform: translateY(1px) scale(0.995); }
+
+.key-op {
+  background: #1f2a3f;
+  border-color: #2b3a59;
+  color: #cfe1ff;
+}
+
+.key-op:hover { background: #23304a; }
+
+.key-equals {
+  background: #0e3b27;
+  border-color: #155c3b;
+  color: #d6ffe9;
+}
+
+.key-equals:hover { background: #bc15c2; }
+
+.key-func {
+  background: #3a1e20;
+  border-color: #5a2c30;
+  color: #ffd6d6;
+}
+
+.key-func:hover { background: #452324; }
+
+.key-zero {
+  grid-column: span 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .key { transition: none; }
+}
