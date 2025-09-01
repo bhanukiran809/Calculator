@@ -10,7 +10,8 @@
 
 * { box-sizing: border-box; }
 h1{
-  color: red;
+  color: rgb(184, 23, 199);
+  text-emphasis-color: aqua;
 }
 body {
   margin: 0;
